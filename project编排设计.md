@@ -16,6 +16,8 @@
 
 # 2.1.saf-boot-starters
 
+这个工程下全部是pom文件，可以认为是"接口定义"。
+
 ## 2.1.1.子模块说明
 
 |            子模块名称                 |                            用途                              |                       备注                       |
@@ -35,6 +37,9 @@
 
 如果业务工程使用多个组件，同时引入对应的saf-starter即可。
 
+注意：
+saf-boot-starter-basic与saf-boot-starter-logging，saf-boot-starter-monitor是基础构建，其余的saf-boot-starter默认引入这3个基础构建。
+
 |            业务方需求                 |                            saf使用方式                              |                       备注                       |
 | ------------------------------------ | ------------------------------------------------------------------- | --------------------------------------------------- |
 | 业务工程使用jvm-cache | pom引入saf-boot-starter-cache-jvm ||
@@ -45,3 +50,7 @@
 | 业务工程使用motan(rpc) | pom引入saf-boot-starter-rpc-motan ||
 | 业务工程使用elasticsearch | pom引入saf-boot-starter-search-elasticsearch | 注意elasticsearch的client与server端版本是否和saf中支持的一致，如果不一致，需要在saf的search-elasticsearch目录下新建支持新版的工程。|
 | 业务工程使用web | pom引入saf-boot-starter-web-classic。 ||
+
+# 2.2.saf-boot-projects
+
+是saf-boot-starters下各个工程的实现，与saf-boot-starters结构设计类似，不再赘述。
