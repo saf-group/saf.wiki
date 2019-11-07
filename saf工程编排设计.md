@@ -16,7 +16,7 @@
 
 # 2.1.saf-boot-starters
 
-这个工程下全部是pom文件，可以认为是"接口定义"。
+这个工程下全部是pom文件，可以认为是"接口定义"，基于springboot的spring.factories机制进行可插拔式扩展。
 
 ## 2.1.1.子模块说明
 
