@@ -43,7 +43,7 @@ saf-boot-starter-basic与saf-boot-starter-logging，saf-boot-starter-monitor是�
 |            业务方需求                 |                            saf使用方式                              |                       备注                       |
 | ------------------------------------ | ------------------------------------------------------------------- | --------------------------------------------------- |
 | 业务工程使用jvm-cache | pom引入saf-boot-starter-cache-jvm ||
-| 业务工程使用redis | pom引入saf-boot-starter-cache-redis | 注意redis-cli的版本，和server是否匹配。 |
+| 业务工程使用redis | pom引入saf-boot-starter-cache-redis | 注意redis-cli的版本，和server是否匹配。如果不匹配，需要在redis下新建工程目录支持新的redis-cli版本。 |
 | 业务工程使用apollo配置中心 | pom引入saf-boot-starter-configcenter-apollo ||
 | 业务工程使用mysql | pom引入saf-boot-starter-db-druid ||
 | 业务工程使用rocketmq | pom引入saf-boot-starter-mq-rocketmq ||
